@@ -2,27 +2,17 @@
 
 **See what your Codex and Claude Code agents are doing, side by side.** Follow a task from the agent that started it to the worker still running it, without switching between terminals.
 
-[Download for Linux · x86_64](https://github.com/pinoerumo/HELM-FLEET-VIEW/releases/latest) · [日本語](README.ja.md)
+**MH Studio · Linux x86_64 · Free release coming soon** · [日本語](README.ja.md)
 
 ![ORRERY view with two groups of agents and a live roster](images/ORRERY.png)
 
 *ORRERY · The UI agent is waiting while its CSS worker is still running. All screenshots use synthetic activity.*
 
-## Get started
+## Availability
 
-Free to use. No subscription, API key or separate account for the viewer. This is a binary distribution; the application source is private.
+MH Studio is preparing a free Linux release. Downloads are not available yet. The installer (.deb) and portable archive will be linked here when ready.
 
-For Ubuntu 24.04 on x86_64 with X11 or XWayland. Choose **one** file under **Assets** on the [latest release](https://github.com/pinoerumo/HELM-FLEET-VIEW/releases/latest):
-
-- **Desktop install — .deb** · Open the package with your installer. Launch **HELM-FLEET-VIEW** from the app menu.
-- **Portable — FleetView-linux-x86_64.tar.gz** · Extract it and run **FleetView** inside the extracted folder. From a terminal:
-
-```sh
-tar -xzf FleetView-linux-x86_64.tar.gz
-./FleetView/FleetView
-```
-
-The viewer detects local Codex or Claude Code sessions. Either works on its own. If the board is empty, start a task in your coding tool and press **F5** to rescan.
+Designed for Ubuntu 24.04 on x86_64 with X11 or XWayland. Use Codex, Claude Code or both. The viewer requires no separate account or API key.
 
 ## Follow the work
 

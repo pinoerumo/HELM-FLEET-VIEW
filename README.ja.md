@@ -2,27 +2,17 @@
 
 **Codex と Claude Code のエージェントを、ひとつの画面で。** どの担当が動いていて、誰がその完了を待っているのか。ターミナルを切り替えずに、依頼のつながりを追える Linux 用のモニターです。
 
-[Linux 版をダウンロード · x86_64](https://github.com/pinoerumo/HELM-FLEET-VIEW/releases/latest) · [English](README.md)
+**MH Studio · Linux x86_64 · 無料配布準備中** · [English](README.md)
 
 ![ORRERYで見るエージェントの関係と稼働一覧](images/ORRERY.png)
 
 *ORRERY｜左側の UI は待機中。その先の CSS が作業を続けています。掲載画面はすべて架空のデータを使っています。*
 
-## はじめに
+## 配布予定
 
-無料で使えます。ビューアー用のアカウント登録や API キーは不要です。実行ファイルを配布し、アプリのソースコードは公開していません。
+MH Studio が開発する無料のデスクトップアプリです。現在は紹介ページのみ公開しています。配布開始後、このページからインストール版（.deb）とポータブル版をダウンロードできます。
 
-対象は Ubuntu 24.04 相当の x86_64 環境（X11 / XWayland）です。[最新版](https://github.com/pinoerumo/HELM-FLEET-VIEW/releases/latest)の **Assets** からどちらか一方を選んでください。
-
-- **アプリ一覧から起動したい方は .deb** をインストールし、アプリ一覧から **HELM-FLEET-VIEW** を開きます。
-- **インストールせずに試したい方は FleetView-linux-x86_64.tar.gz** を展開し、フォルダー内の **FleetView** を実行します。端末から起動する場合は次のとおりです。
-
-```sh
-tar -xzf FleetView-linux-x86_64.tar.gz
-./FleetView/FleetView
-```
-
-Codex と Claude Code はどちらか一方だけでも使えます。盤面が待機中のままなら、普段のツールで作業を開始し、**F5** で再検出してください。
+対象は Ubuntu 24.04 相当の x86_64 環境（X11 / XWayland）です。Codex と Claude Code はどちらか一方だけでも使えます。ビューアー用のアカウントや API キーは不要です。
 
 ## 作業の流れを見る
 
