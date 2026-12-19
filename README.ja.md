@@ -1,8 +1,8 @@
 # HELM-FLEET-VIEW
 
-**Codex と Claude Code のエージェントを、ひとつの画面で。** どの担当が動いていて、誰がその完了を待っているのか。ターミナルを切り替えずに、依頼のつながりを追える Linux 用のモニターです。
+**Codex と Claude Code のエージェントを、ひとつの画面で。** どの担当が動いていて、誰がその完了を待っているのか。ターミナルを切り替えずに、依頼のつながりを追えるデスクトップモニターです。
 
-**MH Studio · Linux x86_64 · 無料配布準備中** · [English](README.md)
+**MH Studio · Windows · macOS · Linux · 無料** · [English](README.md)
 
 ![ORRERYで見るエージェントの関係と稼働一覧](images/ORRERY.png)
 
@@ -12,11 +12,22 @@
 
 <a href="https://ko-fi.com/pinoerumo"><img src="https://storage.ko-fi.com/cdn/kofi2.png" height="40" alt="Ko-fi で MH Studio の開発を応援する"></a>
 
-## 配布予定
+## ダウンロード · v1.0.0
 
-MH Studio が開発する無料のデスクトップアプリです。現在は紹介ページのみ公開しています。配布開始後、このページからインストール版（.deb）とポータブル版をダウンロードできます。
+| 対応環境 | ダウンロード | 起動方法 |
+| --- | --- | --- |
+| Windows x64 | [ポータブル版（ZIP）](https://github.com/pinoerumo/HELM-FLEET-VIEW/releases/download/v1.0.0/HELM-FLEET-VIEW-1.0.0-Windows-x64.zip) | 「すべて展開」後、`FleetView.exe` を起動します。 |
+| macOS 11 以降 · Appleシリコン・Intel | [ユニバーサル版（ZIP）](https://github.com/pinoerumo/HELM-FLEET-VIEW/releases/download/v1.0.0/HELM-FLEET-VIEW-1.0.0-macOS-universal.zip) | 展開して `HELM-FLEET-VIEW.app` を開きます。 |
+| Ubuntu x86_64 | [インストーラー（.deb）](https://github.com/pinoerumo/HELM-FLEET-VIEW/releases/download/v1.0.0/helm-fleet-view_1.0.0_amd64.deb) | インストール後、アプリ一覧から **HELM-FLEET-VIEW** を開きます。 |
+| Linux x86_64 | [ポータブル版（.tar.gz）](https://github.com/pinoerumo/HELM-FLEET-VIEW/releases/download/v1.0.0/HELM-FLEET-VIEW-1.0.0-Linux-x86_64.tar.gz) | 展開して `FleetView/FleetView` を起動します。 |
 
-対象は Ubuntu 24.04 相当の x86_64 環境（X11 / XWayland）です。Codex と Claude Code はどちらか一方だけでも使えます。ビューアー用のアカウントや API キーは不要です。
+**ダウンロード・起動時の注意**
+
+- **Windows：** 実行ファイルは未署名です。実機確認ではダウンロード時に警告が出ましたが、起動時には出ませんでした。Windows 側のセッションを自動検出します。WSL 内の記録は自動検出しません。
+- **Mac：** Developer ID 署名と Apple の公証は受けていません。M1・macOS 13.2 では初回起動時に警告が出ました。Intel 版も同梱していますが、Intel 実機では未確認です。
+- **Linux：** Ubuntu 24.04 相当の X11 / XWayland 環境向けです。ほかのディストリビューションでは追加のライブラリが必要な場合があります。
+
+Codex と Claude Code はどちらか一方だけでも使えます。ビューアー用のアカウントや API キーは不要です。GitHub が自動生成する **Source code** は紹介ページのファイルで、アプリ本体は含みません。
 
 ## 作業の流れを見る
 

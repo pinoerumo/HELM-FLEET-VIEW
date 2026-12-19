@@ -2,21 +2,32 @@
 
 **See what your Codex and Claude Code agents are doing, side by side.** Follow a task from the agent that started it to the worker still running it, without switching between terminals.
 
-**MH Studio · Linux x86_64 · Free release coming soon** · [日本語](README.ja.md)
+**MH Studio · Windows · macOS · Linux · Free** · [日本語](README.ja.md)
 
 ![ORRERY view with two groups of agents and a live roster](images/ORRERY.png)
 
 *ORRERY · The UI agent is waiting while its CSS worker is still running. All screenshots use synthetic activity.*
 
-If you’d like to help fund development, you can buy MH Studio a coffee. Tips are optional and won’t be required to download or use the app.
+If you’d like to help fund development, you can buy MH Studio a coffee. Tips are optional and aren’t required to download or use the app.
 
 <a href="https://ko-fi.com/pinoerumo"><img src="https://storage.ko-fi.com/cdn/kofi2.png" height="40" alt="Buy MH Studio a coffee on Ko-fi"></a>
 
-## Availability
+## Download · v1.0.0
 
-MH Studio is preparing a free Linux release. Downloads are not available yet. The installer (.deb) and portable archive will be linked here when ready.
+| Platform | Download | Getting started |
+| --- | --- | --- |
+| Windows x64 | [Portable ZIP](https://github.com/pinoerumo/HELM-FLEET-VIEW/releases/download/v1.0.0/HELM-FLEET-VIEW-1.0.0-Windows-x64.zip) | Extract the entire ZIP and run `FleetView.exe`. |
+| macOS 11+ · Apple silicon & Intel | [Universal ZIP](https://github.com/pinoerumo/HELM-FLEET-VIEW/releases/download/v1.0.0/HELM-FLEET-VIEW-1.0.0-macOS-universal.zip) | Extract the ZIP and open `HELM-FLEET-VIEW.app`. |
+| Ubuntu x86_64 | [Installer (.deb)](https://github.com/pinoerumo/HELM-FLEET-VIEW/releases/download/v1.0.0/helm-fleet-view_1.0.0_amd64.deb) | Install the package and launch **HELM-FLEET-VIEW** from the app menu. |
+| Linux x86_64 | [Portable archive (.tar.gz)](https://github.com/pinoerumo/HELM-FLEET-VIEW/releases/download/v1.0.0/HELM-FLEET-VIEW-1.0.0-Linux-x86_64.tar.gz) | Extract the archive and run `FleetView/FleetView`. |
 
-Designed for Ubuntu 24.04 on x86_64 with X11 or XWayland. Use Codex, Claude Code or both. The viewer requires no separate account or API key.
+**Before you start**
+
+- **Windows:** The executable is unsigned. We saw a warning during download, but not at launch. Windows sessions are detected automatically; WSL sessions are not.
+- **Mac:** This build is not Developer ID signed or notarized by Apple. On an M1 Mac running macOS 13.2, we saw a warning on first launch. Intel is included but has not been tested on hardware.
+- **Linux:** For Ubuntu 24.04 with X11 or XWayland. Other distributions may need additional libraries.
+
+Use Codex, Claude Code or both. No separate account or API key is required for the viewer. GitHub’s automatic **Source code** archives contain the project page, not the application.
 
 ## Follow the work
 
