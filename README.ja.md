@@ -8,6 +8,10 @@
 
 *ORRERY｜左側の UI は待機中。その先の CSS が作業を続けています。掲載画面はすべて架空のデータを使っています。*
 
+開発を応援したい方は、MH Studio にコーヒーを一杯ごちそうしていただけるとうれしいです。支援は任意で、ダウンロードやご利用に必要ありません。
+
+<a href="https://ko-fi.com/pinoerumo"><img src="https://storage.ko-fi.com/cdn/kofi2.png" height="40" alt="Ko-fi で MH Studio の開発を応援する"></a>
+
 ## 配布予定
 
 MH Studio が開発する無料のデスクトップアプリです。現在は紹介ページのみ公開しています。配布開始後、このページからインストール版（.deb）とポータブル版をダウンロードできます。

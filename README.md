@@ -8,6 +8,10 @@
 
 *ORRERY · The UI agent is waiting while its CSS worker is still running. All screenshots use synthetic activity.*
 
+If you’d like to help fund development, you can buy MH Studio a coffee. Tips are optional and won’t be required to download or use the app.
+
+<a href="https://ko-fi.com/pinoerumo"><img src="https://storage.ko-fi.com/cdn/kofi2.png" height="40" alt="Buy MH Studio a coffee on Ko-fi"></a>
+
 ## Availability
 
 MH Studio is preparing a free Linux release. Downloads are not available yet. The installer (.deb) and portable archive will be linked here when ready.
